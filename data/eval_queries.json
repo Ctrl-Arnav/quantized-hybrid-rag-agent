@@ -1,0 +1,116 @@
+[
+  {
+    "id": "Q01",
+    "query": "Why is NF4 well-suited for quantizing neural network weights?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-101"
+    ]
+  },
+  {
+    "id": "Q02",
+    "query": "How does Reciprocal Rank Fusion combine BM25 and dense search?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-102"
+    ]
+  },
+  {
+    "id": "Q03",
+    "query": "Which factors cause KV-cache memory to grow during decoding?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-103"
+    ]
+  },
+  {
+    "id": "Q04",
+    "query": "How does GQA reduce KV-cache footprint compared to MHA?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-104"
+    ]
+  },
+  {
+    "id": "Q05",
+    "query": "How does AWQ decide which weight channels to protect?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-105"
+    ]
+  },
+  {
+    "id": "Q06",
+    "query": "Why can 4-bit bitsandbytes NF4 be slower than FP16 at batch size 1?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-107"
+    ]
+  },
+  {
+    "id": "Q07",
+    "query": "When does BM25 outperform dense vector embeddings?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-108"
+    ]
+  },
+  {
+    "id": "Q08",
+    "query": "How do you compute cosine similarity using FAISS IndexFlatIP?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-109"
+    ]
+  },
+  {
+    "id": "Q09",
+    "query": "How does constrained decoding guarantee valid JSON outputs?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-110"
+    ]
+  },
+  {
+    "id": "Q10",
+    "query": "What is special about GGUF Q4_K_M quantization?",
+    "expected_tool": "answer_from_context",
+    "expected_doc_ids": [
+      "DOC-114"
+    ]
+  },
+  {
+    "id": "Q11",
+    "query": "Calculate 1 / (60 + 1) + 1 / (60 + 3) for an RRF score.",
+    "expected_tool": "calculator",
+    "expected_doc_ids": [
+      "DOC-102"
+    ]
+  },
+  {
+    "id": "Q12",
+    "query": "Calculate 3.0 * 2 * 0.35 to estimate 4-bit weight VRAM in GB.",
+    "expected_tool": "calculator",
+    "expected_doc_ids": [
+      "DOC-101"
+    ]
+  },
+  {
+    "id": "Q13",
+    "query": "What was the exact retail price of an NVIDIA H200 GPU in March 2026?",
+    "expected_tool": "insufficient_context",
+    "expected_doc_ids": []
+  },
+  {
+    "id": "Q14",
+    "query": "Who won the 2026 FIFA World Cup final?",
+    "expected_tool": "insufficient_context",
+    "expected_doc_ids": []
+  },
+  {
+    "id": "Q15",
+    "query": "What is the default port number for PostgreSQL replication in AWS Aurora?",
+    "expected_tool": "insufficient_context",
+    "expected_doc_ids": []
+  }
+]

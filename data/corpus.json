@@ -1,0 +1,77 @@
+[
+  {
+    "id": "DOC-101",
+    "title": "NF4 Quantization",
+    "text": "NF4 (4-bit NormalFloat) is an information-theoretically optimal data type for normally distributed neural network weights, introduced in QLoRA. Combined with double quantization, it reduces weight memory by roughly 65-75% compared to FP16."
+  },
+  {
+    "id": "DOC-102",
+    "title": "Reciprocal Rank Fusion",
+    "text": "Reciprocal Rank Fusion (RRF) merges ranked document lists from heterogeneous retrievers such as sparse BM25 and dense vector search using the formula score(d) = sum(1 / (k + rank_i(d))), typically with smoothing constant k=60."
+  },
+  {
+    "id": "DOC-103",
+    "title": "KV-Cache Memory",
+    "text": "During autoregressive decoding, KV-cache memory scales linearly with batch size, sequence length, number of transformer layers, number of key-value heads, head dimension, and bytes per element."
+  },
+  {
+    "id": "DOC-104",
+    "title": "Grouped-Query Attention",
+    "text": "Grouped-Query Attention (GQA) reduces KV-cache memory bandwidth and footprint by sharing key and value projections across groups of query heads, interpolating between Multi-Head Attention (MHA) and Multi-Query Attention (MQA)."
+  },
+  {
+    "id": "DOC-105",
+    "title": "AWQ Quantization",
+    "text": "Activation-Aware Weight Quantization (AWQ) protects roughly the top 1% of salient weight channels by observing input activation magnitudes rather than weight magnitudes alone, scaling them prior to 4-bit integer quantization."
+  },
+  {
+    "id": "DOC-106",
+    "title": "GPTQ",
+    "text": "GPTQ is a one-shot post-training quantization algorithm based on approximate second-order information (inverse Hessian) that quantizes weights layer-by-layer to 3-bit or 4-bit precision with minimal perplexity degradation."
+  },
+  {
+    "id": "DOC-107",
+    "title": "BitsAndBytes Dequantization",
+    "text": "In HuggingFace bitsandbytes, 4-bit NF4 weights are stored in compressed format in VRAM and dequantized on-the-fly to FP16 or BF16 during matrix multiplication. This saves significant memory but can add dequantization overhead at batch size 1."
+  },
+  {
+    "id": "DOC-108",
+    "title": "BM25 Retrieval",
+    "text": "BM25 (Best Matching 25) is a probabilistic lexical ranking function based on term frequency saturation and inverse document frequency. It excels at exact keyword, acronym, identifier, and error-code matching where dense embeddings often fail."
+  },
+  {
+    "id": "DOC-109",
+    "title": "FAISS IndexFlatIP",
+    "text": "FAISS IndexFlatIP performs exact inner-product search over dense vectors. When document and query embeddings are L2-normalized, inner product is mathematically identical to cosine similarity."
+  },
+  {
+    "id": "DOC-110",
+    "title": "Constrained Decoding",
+    "text": "Constrained decoding (such as GBNF grammars in llama.cpp or finite-state machines in Outlines) masks invalid vocabulary logits at each generation step to guarantee 100% adherence to a target JSON schema."
+  },
+  {
+    "id": "DOC-111",
+    "title": "Speculative Decoding",
+    "text": "Speculative decoding pairs a small draft model with a larger target model. The draft model proposes K tokens cheaply, and the target model verifies all K tokens in a single parallel forward pass without changing the output distribution."
+  },
+  {
+    "id": "DOC-112",
+    "title": "QLoRA Paged Optimizers",
+    "text": "QLoRA uses NVIDIA unified memory via paged optimizers to automatically evict optimizer states from GPU VRAM to CPU RAM during temporary memory spikes caused by long sequence mini-batches."
+  },
+  {
+    "id": "DOC-113",
+    "title": "Wanda Pruning",
+    "text": "Wanda (Pruning by Weights and Activations) induces unstructured sparsity in LLMs without retraining by scoring each weight as the product of its magnitude and the L2 norm of the corresponding input activation."
+  },
+  {
+    "id": "DOC-114",
+    "title": "GGUF Format",
+    "text": "GGUF is the binary model file format used by llama.cpp. K-quant formats such as Q4_K_M use mixed-precision super-blocks that allocate slightly higher precision to sensitive layers like attention value and feed-forward down projections."
+  },
+  {
+    "id": "DOC-115",
+    "title": "Agentic Abstention",
+    "text": "Reliable RAG agents explicitly support an abstention or insufficient-context tool action. When retrieved chunks do not contain grounded evidence, abstaining prevents fabricated citations and reduces hallucination rates."
+  }
+]
